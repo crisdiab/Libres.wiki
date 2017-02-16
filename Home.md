@@ -17,9 +17,9 @@ Manual de Usuario
 * * ----------Detalle de Gastos de Negocio
 * Ingresar
 * * ----------Ingresar Proveedor
-* * ----------Ingresar Factura Fisica
+* * ----------Ingresar Factura Física
 * * ----------Ingresar Factura Xml
-* Editar Peil
+* Editar Perfil
 * Limites por periodo
 
 Introducción
